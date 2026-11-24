@@ -1,0 +1,70 @@
+plugins {
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'com.kaede.ValineAPI'
+version = '4.0.2'
+
+base.archivesName = 'valineapi-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            mods { valineapi { source sourceSets.main } }
+        }
+        client {}
+        server { args '--nogui' }
+        gameTestServer {
+            workingDirectory project.file('runGameTests')
+            property 'forge.enabledGameTestNamespaces', 'valineapi'
+            mods { valineapi { source sourceSets.test } }
+        }
+    }
+}
+
+def mekanism = 'mekanism:Mekanism:1.20.1-10.4.16.80'
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.20'
+    compileOnly fg.deobf("${mekanism}:api")
+    testCompileOnly fg.deobf("${mekanism}:api")
+    if (providers.gradleProperty('mekanismTest').isPresent()) {
+        runtimeOnly fg.deobf(mekanism)
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepositories(maven {
+            url = 'https://modmaven.dev/artifactory/local-releases/'
+        }, fg.repository)
+        filter { includeGroup 'mekanism' }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+tasks.named('processResources', ProcessResources).configure {
+    inputs.property('modVersion', project.version)
+    filesMatching('META-INF/mods.toml') {
+        expand(modVersion: project.version)
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest.attributes('Implementation-Version': project.version)
+    from('LICENSE') { into 'META-INF' }
+    finalizedBy 'reobfJar'
+}
+
+tasks.register('verifyStorage', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.kaede.ValineAPI.api.StorageVerification'
+}
+
+tasks.named('check') { dependsOn 'verifyStorage' }
