@@ -1,0 +1,10 @@
+{
+  "parent": "valineapi:block/storage",
+  "textures": {
+    "body": "minecraft:block/iron_block",
+    "end": "minecraft:block/smooth_stone",
+    "frame": "minecraft:block/gray_concrete",
+    "panel": "minecraft:block/black_concrete",
+    "accent": "minecraft:block/yellow_concrete"
+  }
+}

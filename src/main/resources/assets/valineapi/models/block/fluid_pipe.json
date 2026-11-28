@@ -1,0 +1,7 @@
+{
+  "parent": "valineapi:block/pipe_center",
+  "textures": {
+    "shell": "minecraft:block/cyan_concrete",
+    "trim": "minecraft:block/iron_block"
+  }
+}
