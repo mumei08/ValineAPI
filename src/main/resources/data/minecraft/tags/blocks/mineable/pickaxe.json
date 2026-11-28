@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "valineapi:fluid_pipe",
+    "valineapi:gas_pipe",
+    "valineapi:energy_pipe",
+    "valineapi:energy_battery",
+    "valineapi:fluid_tank",
+    "valineapi:gas_tank"
+  ]
+}

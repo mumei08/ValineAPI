@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "valineapi:block/gas_tank"
+    }
+  }
+}
