@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#energy",
+    "hub": "valineapi:block/energy_pipe",
+    "energy": "valineapi:block/energy_pipe",
+    "fluid": "valineapi:block/fluid_pipe",
+    "gas": "valineapi:block/gas_pipe",
+    "item": "valineapi:block/item_pipe"
+  },
+  "elements": [
+    {"from": [5, 5, 5], "to": [8, 8, 8], "faces": {"west": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "down": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "north": {"uv": [8, 8, 16, 16], "texture": "#item"}}, "forge_data": {"block_light": 7}},
+    {"from": [5, 5, 8], "to": [8, 8, 11], "faces": {"west": {"uv": [8, 8, 16, 16], "texture": "#item"}, "down": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "south": {"uv": [0, 8, 8, 16], "texture": "#gas"}}, "forge_data": {"block_light": 7}},
+    {"from": [5, 8, 5], "to": [8, 11, 8], "faces": {"west": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "up": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "north": {"uv": [8, 0, 16, 8], "texture": "#fluid"}}, "forge_data": {"block_light": 7}},
+    {"from": [5, 8, 8], "to": [8, 11, 11], "faces": {"west": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "up": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "south": {"uv": [0, 0, 8, 8], "texture": "#energy"}}, "forge_data": {"block_light": 7}},
+    {"from": [8, 5, 5], "to": [11, 8, 8], "faces": {"east": {"uv": [8, 8, 16, 16], "texture": "#item"}, "down": {"uv": [8, 8, 16, 16], "texture": "#item"}, "north": {"uv": [0, 8, 8, 16], "texture": "#gas"}}, "forge_data": {"block_light": 7}},
+    {"from": [8, 5, 8], "to": [11, 8, 11], "faces": {"east": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "down": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "south": {"uv": [8, 8, 16, 16], "texture": "#item"}}, "forge_data": {"block_light": 7}},
+    {"from": [8, 8, 5], "to": [11, 11, 8], "faces": {"east": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "up": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "north": {"uv": [0, 0, 8, 8], "texture": "#energy"}}, "forge_data": {"block_light": 7}},
+    {"from": [8, 8, 8], "to": [11, 11, 11], "faces": {"east": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "up": {"uv": [8, 8, 16, 16], "texture": "#item"}, "south": {"uv": [8, 0, 16, 8], "texture": "#fluid"}}, "forge_data": {"block_light": 7}}
+  ]
+}

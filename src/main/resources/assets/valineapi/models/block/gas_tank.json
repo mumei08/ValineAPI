@@ -1,0 +1,7 @@
+{
+  "parent": "valineapi:block/storage",
+  "textures": {
+    "body": "valineapi:block/gas_tank_side",
+    "end": "valineapi:block/gas_tank_end"
+  }
+}

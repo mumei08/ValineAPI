@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#hub"
+  },
+  "elements": [
+    {
+      "from": [5, 5, 5],
+      "to": [11, 11, 11],
+      "forge_data": { "block_light": 7 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#hub" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#hub" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#hub" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#hub" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#hub" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#hub" }
+      }
+    }
+  ]
+}

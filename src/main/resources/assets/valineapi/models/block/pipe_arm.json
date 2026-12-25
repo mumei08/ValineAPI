@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "particle": "#shaft",
+    "socket": "valineapi:block/pipe_socket"
+  },
+  "elements": [
+    {
+      "from": [6, 6, 0],
+      "to": [10, 10, 5],
+      "forge_data": { "block_light": 8 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#socket" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#shaft" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#shaft" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#shaft", "rotation": 90 },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#shaft", "rotation": 90 }
+      }
+    },
+    {
+      "from": [5.5, 5.5, 1],
+      "to": [10.5, 10.5, 2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#socket" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#socket" },
+        "up": { "uv": [0, 0, 16, 2.5], "texture": "#hub" },
+        "down": { "uv": [0, 0, 16, 2.5], "texture": "#hub" },
+        "west": { "uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90 },
+        "east": { "uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90 }
+      }
+    }
+  ]
+}

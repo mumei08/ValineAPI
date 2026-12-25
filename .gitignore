@@ -1,0 +1,6 @@
+/.gradle/
+/build/
+/run/
+/runGameTests/
+/.idea/
+/out/

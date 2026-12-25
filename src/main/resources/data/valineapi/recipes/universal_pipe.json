@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    { "item": "valineapi:energy_pipe" },
+    { "item": "valineapi:fluid_pipe" },
+    { "item": "valineapi:gas_pipe" },
+    { "item": "valineapi:item_pipe" }
+  ],
+  "result": { "item": "valineapi:universal_pipe", "count": 1 }
+}

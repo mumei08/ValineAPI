@@ -1,0 +1,87 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#body"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "forge_data": { "block_light": 6 },
+      "faces": {
+        "up": { "texture": "#end", "cullface": "up" },
+        "down": { "texture": "#end", "cullface": "down" }
+      }
+    },
+    {
+      "from": [0, 0, 0],
+      "to": [16, 3, 16],
+      "faces": {
+        "north": { "texture": "#body", "cullface": "north" },
+        "south": { "texture": "#body", "cullface": "south" },
+        "west": { "texture": "#body", "cullface": "west" },
+        "east": { "texture": "#body", "cullface": "east" }
+      }
+    },
+    {
+      "from": [0, 13, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "texture": "#body", "cullface": "north" },
+        "south": { "texture": "#body", "cullface": "south" },
+        "west": { "texture": "#body", "cullface": "west" },
+        "east": { "texture": "#body", "cullface": "east" }
+      }
+    },
+    {
+      "from": [0, 3, 0],
+      "to": [3, 13, 16],
+      "faces": {
+        "north": { "texture": "#body", "cullface": "north" },
+        "south": { "texture": "#body", "cullface": "south" }
+      }
+    },
+    {
+      "from": [13, 3, 0],
+      "to": [16, 13, 16],
+      "faces": {
+        "north": { "texture": "#body", "cullface": "north" },
+        "south": { "texture": "#body", "cullface": "south" }
+      }
+    },
+    {
+      "from": [0, 3, 0],
+      "to": [16, 13, 3],
+      "faces": {
+        "west": { "texture": "#body", "cullface": "west" },
+        "east": { "texture": "#body", "cullface": "east" }
+      }
+    },
+    {
+      "from": [0, 3, 13],
+      "to": [16, 13, 16],
+      "faces": {
+        "west": { "texture": "#body", "cullface": "west" },
+        "east": { "texture": "#body", "cullface": "east" }
+      }
+    },
+    {
+      "from": [3, 3, 0],
+      "to": [13, 13, 16],
+      "forge_data": { "block_light": 11 },
+      "faces": {
+        "north": { "texture": "#body", "cullface": "north" },
+        "south": { "texture": "#body", "cullface": "south" }
+      }
+    },
+    {
+      "from": [0, 3, 3],
+      "to": [16, 13, 13],
+      "forge_data": { "block_light": 11 },
+      "faces": {
+        "west": { "texture": "#body", "cullface": "west" },
+        "east": { "texture": "#body", "cullface": "east" }
+      }
+    }
+  ]
+}

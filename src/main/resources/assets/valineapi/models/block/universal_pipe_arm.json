@@ -1,0 +1,16 @@
+{
+  "textures": {
+    "particle": "#energy_arm",
+    "socket": "valineapi:block/pipe_socket",
+    "hub": "valineapi:block/energy_pipe",
+    "shaft": "valineapi:block/fluid_pipe_arm",
+    "energy_arm": "valineapi:block/energy_pipe_arm",
+    "fluid_arm": "valineapi:block/fluid_pipe_arm",
+    "gas_arm": "valineapi:block/gas_pipe_arm",
+    "item_arm": "valineapi:block/item_pipe_arm"
+  },
+  "elements": [
+    {"from": [6, 6, 0], "to": [10, 10, 5], "forge_data": {"block_light": 8}, "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 16], "texture": "#energy_arm"}, "down": {"uv": [0, 0, 16, 16], "texture": "#gas_arm"}, "west": {"uv": [0, 0, 16, 16], "texture": "#item_arm", "rotation": 90}, "east": {"uv": [0, 0, 16, 16], "texture": "#fluid_arm", "rotation": 90}}},
+    {"from": [5.5, 5.5, 1], "to": [10.5, 10.5, 2], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "south": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 2.5], "texture": "#hub"}, "down": {"uv": [0, 0, 16, 2.5], "texture": "#hub"}, "west": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "east": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}}}
+  ]
+}

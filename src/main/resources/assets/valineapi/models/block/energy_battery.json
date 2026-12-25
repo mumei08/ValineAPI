@@ -1,0 +1,7 @@
+{
+  "parent": "valineapi:block/storage",
+  "textures": {
+    "body": "valineapi:block/energy_battery_side",
+    "end": "valineapi:block/energy_battery_end"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#energy",
+    "socket": "valineapi:block/pipe_socket",
+    "hub": "valineapi:block/energy_pipe",
+    "energy": "valineapi:block/energy_pipe",
+    "fluid": "valineapi:block/fluid_pipe",
+    "gas": "valineapi:block/gas_pipe",
+    "item": "valineapi:block/item_pipe",
+    "energy_arm": "valineapi:block/energy_pipe_arm",
+    "fluid_arm": "valineapi:block/fluid_pipe_arm",
+    "gas_arm": "valineapi:block/gas_pipe_arm",
+    "item_arm": "valineapi:block/item_pipe_arm"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        27,
+        -13,
+        44
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.38,
+        0.38,
+        0.38
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        35
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -40,
+        35
+      ],
+      "translation": [
+        1,
+        2,
+        0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -40,
+        35
+      ],
+      "translation": [
+        1,
+        2,
+        0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    }
+  },
+  "elements": [
+    {"from": [0, 5.5, 5.5], "to": [4.25, 10.5, 10.5], "faces": {"west": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 16], "texture": "#energy_arm", "rotation": 90}, "down": {"uv": [0, 0, 16, 16], "texture": "#gas_arm", "rotation": 90}, "north": {"uv": [0, 0, 16, 16], "texture": "#item_arm", "rotation": 90}, "south": {"uv": [0, 0, 16, 16], "texture": "#fluid_arm", "rotation": 90}}},
+    {"from": [0.5, 5, 5], "to": [2, 11, 11], "faces": {"west": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "east": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "down": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "north": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "south": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}}},
+    {"from": [11.75, 5.5, 5.5], "to": [16, 10.5, 10.5], "faces": {"east": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 16], "texture": "#energy_arm", "rotation": 90}, "down": {"uv": [0, 0, 16, 16], "texture": "#gas_arm", "rotation": 90}, "north": {"uv": [0, 0, 16, 16], "texture": "#item_arm", "rotation": 90}, "south": {"uv": [0, 0, 16, 16], "texture": "#fluid_arm", "rotation": 90}}},
+    {"from": [14, 5, 5], "to": [15.5, 11, 11], "faces": {"west": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "east": {"uv": [0, 0, 16, 16], "texture": "#socket"}, "up": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "down": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "north": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}, "south": {"uv": [0, 0, 16, 2.5], "texture": "#hub", "rotation": 90}}},
+    {"from": [4.25, 4.25, 4.25], "to": [8, 8, 8], "faces": {"west": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "down": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "north": {"uv": [8, 8, 16, 16], "texture": "#item"}}},
+    {"from": [4.25, 4.25, 8], "to": [8, 8, 11.75], "faces": {"west": {"uv": [8, 8, 16, 16], "texture": "#item"}, "down": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "south": {"uv": [0, 8, 8, 16], "texture": "#gas"}}},
+    {"from": [4.25, 8, 4.25], "to": [8, 11.75, 8], "faces": {"west": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "up": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "north": {"uv": [8, 0, 16, 8], "texture": "#fluid"}}},
+    {"from": [4.25, 8, 8], "to": [8, 11.75, 11.75], "faces": {"west": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "up": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "south": {"uv": [0, 0, 8, 8], "texture": "#energy"}}},
+    {"from": [8, 4.25, 4.25], "to": [11.75, 8, 8], "faces": {"east": {"uv": [8, 8, 16, 16], "texture": "#item"}, "down": {"uv": [8, 8, 16, 16], "texture": "#item"}, "north": {"uv": [0, 8, 8, 16], "texture": "#gas"}}},
+    {"from": [8, 4.25, 8], "to": [11.75, 8, 11.75], "faces": {"east": {"uv": [0, 8, 8, 16], "texture": "#gas"}, "down": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "south": {"uv": [8, 8, 16, 16], "texture": "#item"}}},
+    {"from": [8, 8, 4.25], "to": [11.75, 11.75, 8], "faces": {"east": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "up": {"uv": [8, 0, 16, 8], "texture": "#fluid"}, "north": {"uv": [0, 0, 8, 8], "texture": "#energy"}}},
+    {"from": [8, 8, 8], "to": [11.75, 11.75, 11.75], "faces": {"east": {"uv": [0, 0, 8, 8], "texture": "#energy"}, "up": {"uv": [8, 8, 16, 16], "texture": "#item"}, "south": {"uv": [8, 0, 16, 8], "texture": "#fluid"}}}
+  ]
+}

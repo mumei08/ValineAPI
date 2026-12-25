@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " I ",
+    "CMC",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "C": {
+      "tag": "forge:ingots/copper"
+    },
+    "M": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "item": "valineapi:item_pipe",
+    "count": 8
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "valineapi:item/pipe",
+  "textures": {
+    "hub": "valineapi:block/energy_pipe",
+    "shaft": "valineapi:block/energy_pipe_arm"
+  }
+}

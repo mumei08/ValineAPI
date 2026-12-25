@@ -1,0 +1,6 @@
+{
+  "parent": "valineapi:block/pipe_center",
+  "textures": {
+    "hub": "valineapi:block/gas_pipe"
+  }
+}
